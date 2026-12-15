@@ -126,9 +126,10 @@ filesystem races or blocking mounts/devices. No hard process memory/CPU deadline
 real-data/PII guarantee or compromised-host protection. Original data remains in
 caller memory and approved synthetic fixture files. See [SECURITY.md](SECURITY.md).
 
-Linux/other-runtime and hosted CI/CodeQL were not run. Immutable-pin tests/Bandit,
-CodeQL and Dependabot files are prepared; repository protections/security
-eligibility remain unverified. No remote repository, push, merge or deployment.
+The original local run covered Windows. The [hosted test matrix](https://github.com/jfrance167/structured-log-redaction-lab/actions/workflows/checks.yml)
+keeps CPython 3.13.7 on Ubuntu 24.04 and Windows. See the workflow run for
+each revision to verify both jobs. The local results above describe the
+original snapshot.
 Optional `requirements-dev.txt` pins Bandit directly; transitive hashes are not
 locked. Existing installed tooling was used without downloading dependencies.
 
